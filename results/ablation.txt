@@ -1,0 +1,8 @@
+Test set = newest 25% of matches. Lower deviance is better.
+
+Feature set                               home dev  away dev
+Constant mean (no model)                     1.539     1.272
+No ELO, no scoring-rate features             1.388     1.269
+ELO, no scoring-rate features                1.339     1.190
+ELO + prior-only scoring rate (used)         1.319     1.179
+ELO + career avg (leaky, not used)           1.213     1.093

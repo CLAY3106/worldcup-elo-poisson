@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+*.log
+
+# data is not redistributed
+dataset/
+
+# generated outputs: keep the small, reproducible ones listed below
+results/*
+!results/elo_features.csv
+!results/ablation.txt
